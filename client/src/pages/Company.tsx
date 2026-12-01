@@ -123,12 +123,11 @@ export default function Company() {
       <section className="container company-feature">
         <Reveal className="company-photo">
           <img
-            src={`${m}IMG-20260901-WA0011.jpg`}
+            src={`${m}IMG-20260910-WA0030.jpg`}
             alt="Soluções DYLANDE em vários dispositivos"
           />
         </Reveal>
         <Reveal delay={0.1}>
-          <span className="eyebrow">A nossa forma de estar</span>
           <h2>Seriedade sem distância.</h2>
           <p>
             Não acreditamos em tecnologia feita para impressionar numa
@@ -156,7 +155,6 @@ export default function Company() {
 
       <section className="container company-differentials">
         <Reveal>
-          <span className="eyebrow">Diferenciais exclusivos</span>
           <h2>O que torna a DYLANDE líder em soluções de gestão.</h2>
         </Reveal>
         <Reveal as="div" className="differentials-grid" amount={0.15}>
@@ -173,7 +171,6 @@ export default function Company() {
       </section>
 
       <section className="container values-band">
-        <span className="eyebrow">O que orienta cada projecto</span>
         <Reveal as="div" className="values-big" amount={0.2}>
           <div>
             <b>01</b>
@@ -199,7 +196,6 @@ export default function Company() {
         <div className="container">
           <Reveal>
             <ShieldCheck size={25} />
-            <span className="eyebrow">Certificações e documentos</span>
             <h2>Conformidade fiscal, comprovada.</h2>
           </Reveal>
           <Reveal as="div" className="company-certs-grid" amount={0.15}>
@@ -265,7 +261,6 @@ export default function Company() {
 
       <section className="container timeline-band">
         <Reveal>
-          <span className="eyebrow">Nossa trajetória</span>
           <h2>A evolução da DYLANDE até nos tornarmos referência.</h2>
         </Reveal>
         <Reveal as="div" className="timeline-grid" amount={0.15}>
@@ -283,7 +278,6 @@ export default function Company() {
 
       <section className="container team-band">
         <Reveal>
-          <span className="eyebrow">Nossa equipa</span>
           <h2>As pessoas por trás da DYLANDE.</h2>
         </Reveal>
         <Reveal as="div" className="team-grid" amount={0.1}>
@@ -300,7 +294,6 @@ export default function Company() {
 
       <section className="container company-cta">
         <Reveal>
-          <span className="eyebrow">Prontos para o próximo capítulo</span>
           <h2>Uma conversa bem orientada já é parte da solução.</h2>
         </Reveal>
         <Magnetic>
