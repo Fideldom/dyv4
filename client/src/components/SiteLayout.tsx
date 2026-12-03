@@ -22,6 +22,7 @@ import {
   Sun,
   X,
   ArrowUpRight,
+  PhoneCall,
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
@@ -48,6 +49,7 @@ const nav = [
   ["Serviços", "/servicos", "services"],
   ["Parceiros", "/parceiros", "partners"],
   ["Certificações", "/certificacoes", "certifications"],
+  ["Contactos", "/contacto", "contact"],
 ] as const;
 
 const navIcons = {
@@ -57,6 +59,7 @@ const navIcons = {
   services: Settings,
   partners: Handshake,
   certifications: Award,
+  contact   : PhoneCall 
 } as const;
 
 function resolvePathname(raw: unknown): string {
@@ -130,11 +133,11 @@ export function SiteLayout({ children }: { children: ReactNode }) {
 
   return (
     <div className="app-shell">
-      {/* =====================================================
+      {/* 
           HEADER GLOBAL
           Este header pertence ao SiteLayout e deve envolver
           todas as rotas/páginas da aplicação.
-      ====================================================== */}
+     */}
 
       <header
         className={`global-header header-solid ${open ? "header-open" : ""}`}
@@ -230,17 +233,13 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         />
       )}
 
-      {/* =====================================================
-          CONTEÚDO
-      ====================================================== */}
+      {/* CONTEÚDO */}
 
       <main className="main-content">
         <PageTransition location={location}>{children}</PageTransition>
       </main>
 
-      {/* =====================================================
-          FOOTER GLOBAL
-      ====================================================== */}
+      {/* FOOTER GLOBAL */}
 
       <footer className="global-footer">
         <div className="container footer-main">
@@ -386,9 +385,7 @@ export const Layout = SiteLayout;
 
 export default SiteLayout;
 
-/* ==========================================================
-   PAGE INTRO
-========================================================== */
+/* PAGE INTRO */
 
 export function PageIntro({
   title,
@@ -410,9 +407,7 @@ export function PageIntro({
   );
 }
 
-/* ==========================================================
-   MEDIA CARD
-========================================================== */
+/* MEDIA CARD */
 
 export function MediaCard({
   image,

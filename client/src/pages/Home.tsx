@@ -192,7 +192,6 @@ export default function Home() {
 
   return (
     <div className="home-page">
-      {/* Hero: a imagem fica no fundo (hero-banner-art) e os dizeres à esquerda */}
       <section
         className={`hero-new hero-banner${currentSlide.id === "home3" ? " is-slide-home3" : ""}`}
       >
@@ -358,8 +357,6 @@ export default function Home() {
       <section className="section-new authority-strip">
         <div className="container authority-grid">
           <Reveal>
-            {/* <ShieldCheck size={25} />
-            <span className="eyebrow">Confiança documentada</span> */}
             <h2>Quando o software é crítico, a prova também é.</h2>
             <p>
               Os dois certificados AGT são apresentados com transparência,
@@ -376,7 +373,6 @@ export default function Home() {
       <section className="section-new reseller-section" id="revendedores">
         <div className="container reseller-hero">
           <Reveal>
-            {/* <span className="eyebrow">Revendedor DYLANDE</span> */}
             <h2>Oportunidade de negócio exclusiva.</h2>
             <p>
               Torne-se nosso parceiro e ganhe 100% de comissão. Transforme a sua
@@ -422,7 +418,6 @@ export default function Home() {
         </Reveal>
         <div className="container reseller-plans-head">
           <Reveal>
-            {/* <span className="eyebrow">Como se tornar parceiro</span> */}
             <h2>Requisitos necessários para se tornar revendedor.</h2>
             <p>
               Documentos e condições essenciais para se tornar o nosso parceiro
@@ -454,7 +449,6 @@ export default function Home() {
       <section className="section-new final-cta">
         <div className="container final-cta-inner">
           <Reveal>
-            {/* <span className="eyebrow">O próximo passo é concreto</span> */}
             <h2>faça crescer o seu negócio connosco</h2>
             <Magnetic>
               <Link href="/contacto" className="button button-primary">

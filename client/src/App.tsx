@@ -14,7 +14,7 @@ import Software from "./pages/Software";
 import Agt from "./pages/Agt";
 import Certifications from "./pages/Certifications";
 import Partners from "./pages/Partners";
-// import Contact from "./pages/Contact";
+import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
 export default function App() {
@@ -31,7 +31,7 @@ export default function App() {
             <Route path="/agt" component={Agt} />
             <Route path="/parceiros" component={Partners} />
             <Route path="/certificacoes" component={Certifications} />
-            {/* <Route path="/contacto" component={Contact} /> */}
+            <Route path="/contacto" component={Contact} />
             <Route component={NotFound} />
           </Switch>
         </SiteLayout>

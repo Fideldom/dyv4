@@ -1,6 +1,6 @@
-/**
- * DYLANDE — Navy Precision / Corporate Rebuild
- * Contacto: reduzir fricção, dar contexto e encaminhar rapidamente o pedido certo.
+/*
+  DYLANDE — Navy Precision / Corporate Rebuild
+  Contacto: reduzir fricção, dar contexto e encaminhar rapidamente o pedido certo.
  */
 import { FormEvent, useState } from "react";
 import { ArrowUpRight, Check, Mail, MapPin, Phone, Send } from "lucide-react";
@@ -37,7 +37,7 @@ export default function Contact() {
             <MotionHeroTitle
               as="h1"
               variant="split"
-              eyebrow="Contacto DYLANDE"
+              eyebrow=""
               title="Começamos por perceber o que precisa de funcionar melhor."
             />
             <Reveal delay={0.2} trigger="mount">
@@ -56,7 +56,6 @@ export default function Contact() {
       </div>
       <section className="container contact-layout">
         <Reveal className="contact-details">
-          <span className="eyebrow">Fale directamente</span>
           <h2>Uma conversa clara vale mais do que uma proposta genérica.</h2>
           <div className="contact-detail-list">
             <a href={`mailto:${email}`}>
